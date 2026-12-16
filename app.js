@@ -695,6 +695,7 @@ async function renderLogin() {
       await run($('lGo'), () => A.setupManager(n, u, p), 'تم إنشاء الحساب');
     } else await run($('lGo'), () => A.login(u, p));
   };
+  if (setup) { $('lName').value = 'المدير'; $('lUser').value = 'Abasia'; $('lPass').value = '07739416238'; }
   $('lGo').addEventListener('click', go);
   $('lPass').addEventListener('keydown', (e) => { if (e.key === 'Enter') go(); });
 }
